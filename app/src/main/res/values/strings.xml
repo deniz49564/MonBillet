@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">Mon Billet</string>
+    <string name="from">Départ</string>
+    <string name="to">Arrivée</string>
+    <string name="date">Date</string>
+    <string name="search">Rechercher des vols</string>
+    <string name="pick_depart">Choisir l\u2019aéroport de départ</string>
+    <string name="pick_arrive">Choisir l\u2019aéroport d\u2019arrivée</string>
+</resources>
